@@ -1,3 +1,8 @@
+//Atividade Avaliativa 3
+//Arthur Machado e Danielle Chagas
+//25/04/2026
+
+
 // Importações necessárias do React e React Native
 import React, { useState } from 'react';
 import {
